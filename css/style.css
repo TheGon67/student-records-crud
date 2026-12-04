@@ -1,0 +1,65 @@
+/* Member 5: Delete feature + styling */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 { text-align: center; margin-bottom: 1.5rem; color: #1a365d; }
+
+#student-form {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center;
+  background: #fff; padding: 1rem; border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); margin-bottom: 1rem;
+}
+
+#student-form input {
+  padding: 0.5rem 0.75rem; border: 1px solid #cbd2d9;
+  border-radius: 4px; font-size: 1rem;
+}
+
+#student-form input:focus { outline: 2px solid #3182ce; border-color: transparent; }
+
+#student-form button {
+  padding: 0.5rem 1rem; border: none; border-radius: 4px;
+  font-size: 1rem; cursor: pointer; background: #3182ce; color: #fff;
+}
+
+#student-form button:hover { background: #2c5282; }
+#cancel-btn { background: #718096; }
+#cancel-btn:hover { background: #4a5568; }
+
+#search {
+  display: block; width: 100%; max-width: 400px; margin: 0 auto 1rem;
+  padding: 0.5rem 0.75rem; border: 1px solid #cbd2d9;
+  border-radius: 4px; font-size: 1rem;
+}
+
+#student-table {
+  width: 100%; border-collapse: collapse; background: #fff;
+  border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#student-table th, #student-table td {
+  padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #e4e7eb;
+}
+
+#student-table thead { background: #1a365d; color: #fff; }
+#student-table tbody tr:nth-child(even) { background: #f7fafc; }
+#student-table tbody tr:hover { background: #ebf4ff; }
+
+#student-table td button {
+  padding: 0.35rem 0.7rem; margin-right: 0.25rem;
+  border: none; border-radius: 4px; font-size: 0.85rem; cursor: pointer;
+}
+
+#student-table td button.edit-btn { background: #3182ce; color: #fff; }
+#student-table td button.delete-btn { background: #e53e3e; color: #fff; }
+#student-table td button.delete-btn:hover { background: #c53030; }
+.empty-row td { text-align: center; color: #718096; font-style: italic; }
