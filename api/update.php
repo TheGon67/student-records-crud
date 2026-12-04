@@ -7,11 +7,25 @@ if ($_SERVER['REQUEST_METHOD'] !== 'PUT') {
 }
 
 $input  = getJsonInput();
-$id     = $input['id'] ?? null;
-$name   = $input['name'] ?? '';
-$course = $input['course'] ?? '';
-$year   = $input['year_level'] ?? null;
+$id     = filter_var($input['id'] ?? null, FILTER_VALIDATE_INT);
+$name   = trim($input['name'] ?? '');
+$course = trim($input['course'] ?? '');
+$year   = filter_var($input['year_level'] ?? null, FILTER_VALIDATE_INT);
 
-$stmt = $pdo->prepare('UPDATE students SET name = ?, course = ?, year_level = ? WHERE id = ?');
-$stmt->execute([$name, $course, $year, $id]);
-respond(['success' => true]);
+if (!$id || $name === '' || $course === '' || $year === false || $year < 1 || $year > 5) {
+    respond(['success' => false, 'message' => 'Invalid input'], 400);
+}
+
+try {
+    $check = $pdo->prepare('SELECT id FROM students WHERE id = ?');
+    $check->execute([$id]);
+    if (!$check->fetch()) {
+        respond(['success' => false, 'message' => 'Student not found'], 404);
+    }
+
+    $stmt = $pdo->prepare('UPDATE students SET name = ?, course = ?, year_level = ? WHERE id = ?');
+    $stmt->execute([$name, $course, $year, $id]);
+    respond(['success' => true]);
+} catch (PDOException $e) {
+    respond(['success' => false, 'message' => 'Database error'], 500);
+}
