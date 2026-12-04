@@ -426,4 +426,4 @@ The release will be published after the team completes integration and testing.
 
 ## Team Motto
 
-Team motto: TBD
+Team motto: Code together, ship together.
