@@ -423,3 +423,7 @@ The completed project will be published through GitHub Releases.
 **Release Title:** Student Records Manager v1.0
 
 The release will be published after the team completes integration and testing.
+
+## Team Motto
+
+Team motto: TBD
