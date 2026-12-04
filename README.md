@@ -11,7 +11,42 @@ The application uses HTML, CSS, and JavaScript for the frontend, PHP for the bac
 The application runs locally using Docker with Apache, PHP, and MySQL.
 
 ## 2. Team Members and Responsibilities
+1. Member 2, Dagon
 
+docs/motto-dagon
+- Get Member 3's approval.
+- Merge into main.
+- No conflict resolution is required for this first PR.
+
+Conflict resolution 1
+2. Member 3, Alvarez
+
+docs/motto-alvarez
+- Pull the updated main.
+- Merge main into the motto branch.
+- Resolve the README conflict.
+- Push the resolution.
+- Get approval and merge.
+
+Conflict resolution 2
+3. Member 4, Dalde
+
+docs/motto-dalde
+- Pull the latest main, including Member 3's motto.
+- Merge main into the motto branch.
+- Resolve the conflict.
+- Push the resolution.
+- Get approval and merge.
+
+Conflict resolution 3
+4. Member 5, Cabaluna
+
+docs/motto-cabaluna
+- Pull the latest main, including Members 2, 3, and 4.
+- Merge main into the motto branch.
+- Resolve the conflict.
+- Push the resolution.
+- Get approval and merge.
 | Member | Name | Role | Assigned Feature |
 |---|---|---|---|
 | 1 | DAGON, JOHN WINLOYD S. | Team Leader / Repository Maintainer | Project Setup, Database, Documentation |
@@ -426,4 +461,4 @@ The release will be published after the team completes integration and testing.
 
 ## Team Motto
 
-Team motto: TBD
+- Team motto: Delete the bugs, not the database.
