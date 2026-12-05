@@ -426,10 +426,7 @@ The release will be published after the team completes integration and testing.
 
 ## Team Motto
 
-<<<<<<< HEAD
 Team motto: Code together, ship together.
-=======
 - Team motto: Small commits, big progress
 Team motto: You Only Lived Once
     
->>>>>>> main
