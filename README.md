@@ -426,4 +426,6 @@ The release will be published after the team completes integration and testing.
 
 ## Team Motto
 
+- Team motto: Small commits, big progress
 Team motto: You Only Lived Once
+    
